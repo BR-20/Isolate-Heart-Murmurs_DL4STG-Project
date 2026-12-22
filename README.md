@@ -89,4 +89,4 @@ Trained models and cached signals are not included because of their size. Runnin
 
 ## Use of AI tools
 
-Claude (Anthropic) was used to generate code for the experiments, to format the result tables and to make the architecture figures. It was also used to check and write text in the report, to edit the explanatory text in these notebooks, and to write this README. All reported numbers come from the outputs of our own experiment runs.
+Claude (Anthropic) was used for code and debugging in these notebooks. All numbers come from the outputs of our own experiment runs.
