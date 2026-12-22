@@ -30,7 +30,6 @@ Run the notebooks on Kaggle in this order. Attach the listed inputs before each 
 | 5 | `11 - Baseline - Frame Transformer without phases` | Transformer on short sound frames, without phases or graph (FRAME6_MIL) | CirCor, 06b, 08 | yes | 4 h 3 min |
 | 6 | `12 - Report - Final result tables` | Builds the final tables from the saved predictions, trains nothing | outputs of 06b, 08, 09, 10, 11 | no | 5 min |
 
-Steps 3, 4 and 5 do not depend on each other. The notebooks find their inputs by file name, so the Kaggle notebook titles do not matter. Notebooks 08 to 12 write their shared code to `murmur_lib.py` themselves.
 
 ## Evaluation
 
