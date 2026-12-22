@@ -1,0 +1,4 @@
+group,n,n_pos,auroc,sensitivity,specificity
+high,963,201,0.947,0.856,0.934
+low,963,145,0.91,0.752,0.932
+mid,963,153,0.935,0.837,0.943

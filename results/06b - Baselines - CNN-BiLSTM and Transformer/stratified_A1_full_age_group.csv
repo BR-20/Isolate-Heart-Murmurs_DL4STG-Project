@@ -1,0 +1,6 @@
+group,n,n_pos,auroc,sensitivity,specificity
+Adolescent,217,47,0.922,0.83,0.924
+Child,2044,362,0.947,0.856,0.927
+Infant,368,72,0.93,0.833,0.865
+Neonate,7,1,,,0.833
+Young Adult,23,3,,,0.75

@@ -1,0 +1,93 @@
+{
+  "v1": {
+    "val": {
+      "macro_f1": 0.8953017736512585,
+      "weighted_f1": 0.9031206016016669,
+      "micro_f1_accuracy": 0.9031955040129938,
+      "mean_iou": 0.8112859077313328,
+      "nll": 0.2637774836427003,
+      "coverage": 0.5079608921331543,
+      "f1_per_class": {
+        "S1": 0.885,
+        "Systole": 0.8951,
+        "S2": 0.8684,
+        "Diastole": 0.9327
+      }
+    },
+    "test": {
+      "macro_f1": 0.8911630746201262,
+      "weighted_f1": 0.89865049487332,
+      "micro_f1_accuracy": 0.898720727115825,
+      "mean_iou": 0.8044915531233421,
+      "nll": 0.27615714759411714,
+      "coverage": 0.5133968894417551,
+      "f1_per_class": {
+        "S1": 0.878,
+        "Systole": 0.8917,
+        "S2": 0.8667,
+        "Diastole": 0.9283
+      }
+    },
+    "best_epoch": 36,
+    "order_raw": {
+      "in_order": 0.9321411189892261,
+      "recs_with_violation": 0.7414634146341463,
+      "n_transitions": 104791
+    },
+    "order_clean": {
+      "in_order": 0.9620472160708636,
+      "recs_with_violation": 0.6552845528455284,
+      "n_transitions": 101152
+    }
+  },
+  "v2": {
+    "val": {
+      "macro_f1": 0.8971099483359724,
+      "weighted_f1": 0.904784995358701,
+      "micro_f1_accuracy": 0.904802769730955,
+      "mean_iou": 0.8142295258109679,
+      "nll": 0.2625244474952563,
+      "coverage": 0.5079608921331543,
+      "f1_per_class": {
+        "S1": 0.8876,
+        "Systole": 0.8967,
+        "S2": 0.8704,
+        "Diastole": 0.9338
+      }
+    },
+    "test": {
+      "macro_f1": 0.8935318408262225,
+      "weighted_f1": 0.9008130349698494,
+      "micro_f1_accuracy": 0.9008141080513046,
+      "mean_iou": 0.8083140168010432,
+      "nll": 0.27363351123702373,
+      "coverage": 0.5133968894417551,
+      "f1_per_class": {
+        "S1": 0.8818,
+        "Systole": 0.8934,
+        "S2": 0.8692,
+        "Diastole": 0.9297
+      }
+    },
+    "best_epoch": 11,
+    "order_raw": {
+      "in_order": 0.9338428515049717,
+      "recs_with_violation": 0.6731707317073171,
+      "n_transitions": 103889
+    },
+    "order_clean": {
+      "in_order": 0.9642238892094633,
+      "recs_with_violation": 0.6048780487804878,
+      "n_transitions": 100514
+    }
+  },
+  "self_training": {
+    "pseudo_fraction_of_unannotated": 0.6043974183357108,
+    "pseudo_samples": 12353879,
+    "recs_without_gt_used": 7,
+    "train_recs_v2": 1911,
+    "filter_precision_on_val_annotated": 0.926771300687661,
+    "filter_coverage_on_val_annotated": 0.8819504850628861,
+    "plain_argmax_accuracy_on_val_annotated": 0.9093398498495849
+  }
+}

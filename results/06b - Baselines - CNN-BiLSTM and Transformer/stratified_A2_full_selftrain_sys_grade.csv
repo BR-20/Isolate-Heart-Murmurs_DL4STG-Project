@@ -1,0 +1,6 @@
+group,n,n_pos,auroc,sensitivity,specificity
+I/VI,203,203,,0.665,
+II/VI,109,109,,0.817,
+III/VI,185,185,,0.995,
+n/a,2,2,,,
+negative,2391,0,,,0.936

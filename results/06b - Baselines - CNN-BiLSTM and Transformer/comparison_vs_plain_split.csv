@@ -1,0 +1,11 @@
+arm,prev_fold_mean,new_fold_mean,d_fold_mean,prev_pooled,new_pooled,d_pooled
+A1_full,0.943,0.943,0.0,0.936,0.939,0.003
+A2_full_selftrain,0.943,0.94,-0.003,0.937,0.933,-0.004
+B1_shuffled_order,0.938,0.939,0.001,0.936,0.933,-0.003
+B2_no_duration,0.937,0.935,-0.002,0.937,0.922,-0.015
+B3_no_phase_labels,0.915,0.911,-0.004,0.907,0.907,-0.0
+B4_timing_only,0.651,0.618,-0.033,0.646,0.611,-0.035
+B5_meanpool_no_attention,0.934,0.932,-0.002,0.932,0.924,-0.008
+C1_fixed_frames_no_segmentation,0.883,0.892,0.009,0.881,0.886,0.005
+N0_label_permutation_control,0.448,0.501,0.053,0.458,0.498,0.04
+G1_gb_pooled,0.923,0.929,0.006,0.922,0.93,0.008

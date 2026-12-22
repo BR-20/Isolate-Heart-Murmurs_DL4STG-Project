@@ -1,0 +1,8 @@
+{
+  "scheme": "stratified_group_kfold_additional_id_v1",
+  "n_patients": 942,
+  "n_groups": 872,
+  "n_related_pairs": 70,
+  "pairs_crossing_in_used_split": 0,
+  "pairs_crossing_if_plain_split": 51
+}

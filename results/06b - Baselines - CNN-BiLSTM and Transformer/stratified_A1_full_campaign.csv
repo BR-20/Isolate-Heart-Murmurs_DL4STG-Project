@@ -1,0 +1,3 @@
+group,n,n_pos,auroc,sensitivity,specificity
+CC2014,1165,177,0.925,0.825,0.903
+CC2015,1725,322,0.947,0.854,0.922
